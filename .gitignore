@@ -1,0 +1,23 @@
+node_modules/
+# .turbo/
+# .next/
+# dist/
+# coverage/
+
+# apps/web/next-env.d.ts
+
+# .logs/
+# *.log
+# *.tsbuildinfo
+# .eslintcache
+
+# .env
+# .env.local
+# .env.*.local
+
+# .husky/_/
+# .vercel/
+
+# .DS_Store
+# .env
+# *.tsbuildinfo
