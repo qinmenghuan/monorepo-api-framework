@@ -1,5 +1,5 @@
 {
-  "name": "@monorepo-api-app/ai-engine",
+  "name": "@monorepo-ai-app/ai-engine",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -11,6 +11,6 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "@monorepo-api-app/configs": "workspace:*"
+    "@monorepo-ai-app/configs": "workspace:*"
   }
 }

@@ -14,7 +14,7 @@ importers:
 
   packages/ai-engine:
     dependencies:
-      '@monorepo-api-app/configs':
+      '@monorepo-ai-app/configs':
         specifier: workspace:*
         version: link:../configs
 
