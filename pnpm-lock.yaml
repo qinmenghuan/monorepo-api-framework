@@ -17,6 +17,9 @@ importers:
       '@monorepo-ai-app/configs':
         specifier: workspace:*
         version: link:../configs
+      '@monorepo-ai-app/types':
+        specifier: workspace:*
+        version: link:../types
 
   packages/configs: {}
 

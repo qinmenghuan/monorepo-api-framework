@@ -11,6 +11,7 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "@monorepo-ai-app/configs": "workspace:*"
+    "@monorepo-ai-app/configs": "workspace:*",
+    "@monorepo-ai-app/types": "workspace:*"
   }
 }
